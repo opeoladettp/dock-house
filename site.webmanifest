@@ -1,0 +1,25 @@
+{
+  "name": "Dock House of Fashion",
+  "short_name": "Dock House",
+  "description": "Contemporary West African menswear by David Mba Dock. Handwoven Kente, Adinkra and wax print, reimagined as modern tailoring between Accra and the United Kingdom.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#efece4",
+  "theme_color": "#efece4",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "assets/favicon/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/favicon/favicon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

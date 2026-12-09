@@ -236,7 +236,7 @@
         .filter(Boolean)
         .join('\n');
 
-      return `mailto:mbadavid050@gmail.com?subject=${encodeURIComponent(
+      return `mailto:contact@dockhouseatelier.co.uk?subject=${encodeURIComponent(
         `Website enquiry — ${data.name}`
       )}&body=${encodeURIComponent(body)}`;
     };
@@ -266,7 +266,9 @@
       const formData = new FormData(form);
       const data = {};
       formData.forEach((value, key) => {
-        if (key !== '_honey') data[key] = value;
+        if (key === '_honey') return;
+        const cleanValue = typeof value === 'string' ? value.trim() : value;
+        if (cleanValue !== '') data[key] = cleanValue;
       });
 
       const endpoint = form.dataset.ajaxEndpoint;
